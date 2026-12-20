@@ -5,6 +5,11 @@ An end-to-end fraud analytics pipeline built with **Google BigQuery (SQL)**, **P
 ## Executive Summary
 Using the PaySim synthetic mobile money dataset (~2.5M transactions loaded into BigQuery), this project identifies high-risk sender behavior in a severely imbalanced environment (~0.09% baseline fraud rate). Rather than relying on a single rigid rule, the pipeline combines unsupervised anomaly scoring with supervised probability modeling and surfaces the results in a two-page Power BI dashboard.
 
+## Why I Built This (Business Context)
+In payment, fintech, and telecom environments, fraud teams operate under extreme class imbalance (here, ~0.09% baseline fraud) and high transaction volume. Relying on a single static rule—like flagging only full account zero-outs—leaves blind spots, while handing raw model scores to analysts without prioritization slows down investigations. 
+
+I built this project to simulate a full production-style analytics workflow: auditing and engineering features in **BigQuery**, pairing unsupervised anomaly detection with supervised risk scoring in **Python**, and translating those signals into an executive overview and prioritized **Power BI** triage queue focused on dollar exposure.
+
 ### Key Metrics
 * **Total Active Senders Evaluated:** 22K
 * **High-Priority Flagged Share:** 8.71%
