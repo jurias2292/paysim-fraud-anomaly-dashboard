@@ -1,0 +1,194 @@
+table scored_risk_queue
+	lineageTag: 9edeee9e-5bf0-4353-976f-c775fd9d1109
+
+	measure 'Total Active Senders' =
+			
+			DISTINCTCOUNT(scored_risk_queue[sender_id])
+		formatString: 0
+		lineageTag: 44c76584-8493-4d2d-acf0-c6ad740ca7e2
+
+	measure 'High-Priority Flagged %' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        COUNTROWS(scored_risk_queue),
+			        scored_risk_queue[risk_tier] = "High Priority - Investigate"
+			    ),
+			    COUNTROWS(scored_risk_queue),
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 635fcf33-163c-4fc8-88b0-c57500f5573f
+
+	measure 'Total Flagged Volume' =
+			
+			CALCULATE(
+			    SUM(scored_risk_queue[total_volume]),
+			    scored_risk_queue[risk_tier] = "High Priority - Investigate"
+			)
+		lineageTag: 3da52a7b-90b5-4d4c-b8b5-0c44eefd03c4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Fraud Catch Rate (Recall)' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        COUNTROWS(scored_risk_queue),
+			        scored_risk_queue[confirmed_fraud_label] = 1,
+			        scored_risk_queue[risk_tier] = "High Priority - Investigate"
+			    ),
+			    CALCULATE(
+			        COUNTROWS(scored_risk_queue),
+			        scored_risk_queue[confirmed_fraud_label] = 1
+			    ),
+			    0
+			)
+		lineageTag: cb097429-d361-4049-bbba-811a831063aa
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column sender_id
+		dataType: string
+		lineageTag: 1280cc14-2cca-4055-aab4-19f335585ebc
+		summarizeBy: none
+		sourceColumn: sender_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column tx_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 9080b64b-cd22-493f-a35c-5fddfc9e38fd
+		summarizeBy: none
+		sourceColumn: tx_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column active_hours
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f053e23-f3cf-4705-a95e-e72a53c515b8
+		summarizeBy: none
+		sourceColumn: active_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_tx_per_hour
+		dataType: double
+		formatString: 0
+		lineageTag: 0cd1f741-229a-4260-ae04-76fea02d0a64
+		summarizeBy: none
+		sourceColumn: avg_tx_per_hour
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_volume
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: f134660a-a778-4fb4-90d7-0f0438909054
+		summarizeBy: none
+		sourceColumn: total_volume
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column max_single_tx
+		dataType: double
+		lineageTag: 5f4e8aab-f485-4f9c-b30b-cf4a9350b388
+		summarizeBy: none
+		sourceColumn: max_single_tx
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column zero_out_events
+		dataType: int64
+		formatString: 0
+		lineageTag: 7526aec7-857a-4ad2-b8b6-38b0622e0923
+		summarizeBy: none
+		sourceColumn: zero_out_events
+
+		annotation SummarizationSetBy = Automatic
+
+	column confirmed_fraud_label
+		dataType: int64
+		formatString: 0
+		lineageTag: f5108380-b84a-48ad-87b2-907693a97760
+		summarizeBy: none
+		sourceColumn: confirmed_fraud_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column anomaly_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 60c38944-5fa8-4118-abb3-1fabda49117a
+		summarizeBy: none
+		sourceColumn: anomaly_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column anomaly_score
+		dataType: double
+		formatString: 0.0000
+		lineageTag: a0125d3e-5bda-4609-91e3-12212e057522
+		summarizeBy: none
+		sourceColumn: anomaly_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column fraud_risk_prob
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: b8aee859-f7bb-4fef-87ce-de9af5752dd2
+		summarizeBy: none
+		sourceColumn: fraud_risk_prob
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_tier
+		dataType: string
+		lineageTag: f16ff2bf-9dc2-48ad-8757-152b1e88b1f9
+		summarizeBy: none
+		sourceColumn: risk_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Anomaly Status' =
+			
+			IF(scored_risk_queue[anomaly_flag] = 1, "Anomaly Detected", "Normal")
+		lineageTag: 96d2d548-458d-4750-8472-e59152307a79
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fraud Risk Level' =
+			
+			SWITCH(
+			    TRUE(),
+			    scored_risk_queue[fraud_risk_prob] >= 0.75, "High Risk (>=75%)",
+			    scored_risk_queue[fraud_risk_prob] >= 0.40, "Medium Risk (40–74%)",
+			    scored_risk_queue[fraud_risk_prob] >= 0.15, "Low-Moderate (15–39%)",
+			    "Minimal Risk (<15%)"
+			)
+		lineageTag: 0eac9a93-3fbe-4086-a776-9698a5eb3ecf
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition scored_risk_queue = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("C:\Users\juria\Documents\Fraud Analysis Project\scored_risk_queue.csv"),[Delimiter=",", Columns=12, QuoteStyle=QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"sender_id", type text}, {"tx_count", Int64.Type}, {"active_hours", Int64.Type}, {"avg_tx_per_hour", Int64.Type}, {"total_volume", type number}, {"max_single_tx", type number}, {"zero_out_events", Int64.Type}, {"confirmed_fraud_label", Int64.Type}, {"anomaly_flag", Int64.Type}, {"anomaly_score", type number}, {"fraud_risk_prob", Int64.Type}, {"risk_tier", type text}}),
+				  #"Changed data type to decimal" = Table.TransformColumnTypes(#"Changed column type", {{"avg_tx_per_hour", type number}, {"fraud_risk_prob", type number}})
+				in
+				  #"Changed data type to decimal"
+
+	annotation PBI_ResultType = Table
+

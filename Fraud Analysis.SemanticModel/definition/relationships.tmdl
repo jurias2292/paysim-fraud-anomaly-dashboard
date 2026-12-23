@@ -1,0 +1,4 @@
+relationship 5d281c9a-dcfe-2f73-17e7-430b25df2214
+	fromColumn: raw_transactions.nameOrig
+	toColumn: scored_risk_queue.sender_id
+

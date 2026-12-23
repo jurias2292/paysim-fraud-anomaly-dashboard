@@ -1,0 +1,3833 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "scored_risk_queue": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "scored risk queue": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "scored_risk_queue": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "queue": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "risk queue": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "scored risk column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "risk column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "scored risk line": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "scored risk file": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "scored risk crocodile": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "scored risk train": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "scored risk row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "risk line": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "risk file": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "risk crocodile": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.sender_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "sender_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sender id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sender_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "sender": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "sender identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "sender identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "sender identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "sender credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "despatcher": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dispatcher": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "contributor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "writer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "transmitter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "disseminator": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.tx_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "tx_count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tx count": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tx_count": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "tx amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.active_hour": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "active_hours"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "active hour": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "active_hours": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "active period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "active era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "active epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "active age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "Active Hours": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.avg_tx_per_hour": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "avg_tx_per_hour"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg tx per hour": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "avg_tx_per_hour": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "average tx per hour": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "Avg Tx / Hour": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.total_volume": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "total_volume"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total volume": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "total_volume": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "volume": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate volume": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall volume": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "total capacity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "total size": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "total bulk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "capacity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "size": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "bulk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "total tome": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tome": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.max_single_tx": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "max_single_tx"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "max single tx": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "max_single_tx": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "tx": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "single tx": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "maximum single tx": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.zero_out_events": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "zero_out_events"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zero out events": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zero out event": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "zero_out_events": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "events": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "event": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        },
+			        {
+			          "out events": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "out event": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        },
+			        {
+			          "zero": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "zippo out event": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "out procedure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "nothing out event": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "nil out event": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "zip out event": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "zilch out event": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "naught out event": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "procedure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "zippo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "out proceeding": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.confirmed_fraud_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "confirmed_fraud_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "confirmed fraud label": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "confirmed_fraud_label": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "label": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "fraud label": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "confirmed fraud sticker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "fraud sticker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "confirmed fraud tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "confirmed fraud decal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sticker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "fraud tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "fraud decal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "decal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "confirmed fraud name tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.604
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.anomaly_flag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "anomaly_flag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anomaly flag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "anomaly_flag": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "flag": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "anomaly ensign": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "anomaly pennant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "anomaly pennon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "anomaly emblem": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "anomaly streamer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ensign": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pennant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pennon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "emblem": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "streamer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.anomaly_score": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "anomaly_score"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anomaly score": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "anomaly_score": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "score": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "anomaly notch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "anomaly slash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "anomaly groove": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "anomaly nick": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "anomaly cut": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "anomaly mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "notch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "slash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "groove": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "nick": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.fraud_risk_prob": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "fraud_risk_prob"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fraud risk prob": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fraud_risk_prob": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Fraud Prob": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.risk_tier": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "risk_tier"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "risk tier": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "risk_tier": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "tier": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "risk row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "risk layer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "risk stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "risk rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "risk step": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "risk story": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "layer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "story": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.anomaly_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "Anomaly Status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anomaly status": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "status": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "anomaly category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "anomaly importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "anomaly prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "anomaly prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "anomaly condition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "anomaly class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.fraud_risk_level": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "Fraud Risk Level"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fraud risk level": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "level": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "risk level": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "fraud risk quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "fraud risk threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "risk quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "risk threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "fraud risk amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "fraud risk grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "fraud risk point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "fraud risk rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "fraud risk tier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.total_active_senders": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "Total Active Senders"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total active senders": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "senders": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "active senders": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate active sender": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall active sender": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.highpriority_flagged_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "High-Priority Flagged %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "high-priority flagged %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "high priority flagged %": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "high-priority flagged percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "high priority flagged percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "high-priority flagged pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "high priority flagged pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.total_flagged_volume": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "Total Flagged Volume"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total flagged volume": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate flagged volume": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall flagged volume": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "total flagged capacity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "total flagged size": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "total flagged bulk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "total flagged tome": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "total flagged book": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "total flagged work": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "total flagged edition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.458
+			          }
+			        }
+			      ]
+			    },
+			    "scored_risk_queue.fraud_catch_rate_recall": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "scored_risk_queue",
+			          "ConceptualProperty": "Fraud Catch Rate (Recall)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fraud catch rate (recall)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fraud catch rate": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "raw transaction": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "raw_transactions": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "transaction": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "raw operation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "operation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "raw deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "raw business": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "raw contract": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "raw matter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "business": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "contract": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "matter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.step": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "step"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "step": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "phase": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "footstep": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "pace": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "stride": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "Transaction Type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.amount": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "amount"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "amount": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "expanse": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.name_orig": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "nameOrig"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "name orig": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nameOrig": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "nickname orig": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "title orig": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "label orig": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "tag orig": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.oldbalance_org": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "oldbalanceOrg"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "oldbalance org": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "oldbalanceOrg": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.newbalance_orig": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "newbalanceOrig"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "newbalance orig": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "newbalanceOrig": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.name_dest": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "nameDest"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "name dest": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nameDest": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "nickname dest": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "title dest": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "label dest": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "tag dest": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "Recipient Account": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.oldbalance_dest": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "oldbalanceDest"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "oldbalance dest": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "oldbalanceDest": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.newbalance_dest": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "newbalanceDest"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "newbalance dest": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "newbalanceDest": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.is_fraud": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "isFraud"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "is fraud": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "isFraud": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "fraud": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "is deception": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "is deceit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "deception": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "deceit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "is scam": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "is scheme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "is con": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "is swindle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "is racket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "is fake": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "raw_transaction.is_flagged_fraud": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "raw_transactions",
+			          "ConceptualProperty": "isFlaggedFraud"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "is flagged fraud": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "isFlaggedFraud": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "is flagged deception": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "is flagged deceit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "is flagged scam": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "is flagged scheme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "is flagged con": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "is flagged swindle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "is flagged racket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "is flagged fake": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "is flagged counterfeit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "is flagged imitation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "raw_transaction_has_oldbalance_org": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.oldbalance_org": {
+			          "Target": {
+			            "Entity": "raw_transaction.oldbalance_org"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.oldbalance_org"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_oldbalance_org"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "raw_transaction.oldbalance_org"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "oldbalance_org_indicates_how_expensive_raw_transactions_are"
+			        }
+			      ]
+			    },
+			    "raw_transaction_has_amount": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.amount": {
+			          "Target": {
+			            "Entity": "raw_transaction.amount"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.amount"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_amounts"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "raw_transaction.amount"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "amount_indicates_how_expensive_raw_transactions_are"
+			        }
+			      ]
+			    },
+			    "raw_transaction_has_type": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.type": {
+			          "Target": {
+			            "Entity": "raw_transaction.type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_types"
+			        }
+			      ]
+			    },
+			    "raw_transaction_has_step": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.step": {
+			          "Target": {
+			            "Entity": "raw_transaction.step"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.step"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_steps"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_fraud_catch_rate_recall": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.fraud_catch_rate_recall": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.fraud_catch_rate_recall"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.fraud_catch_rate_recall"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_fraud_catch_rate_recall"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_total_flagged_volume": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.total_flagged_volume": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.total_flagged_volume"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.total_flagged_volume"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_total_flagged_volume"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_highpriority_flagged_": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.highpriority_flagged_": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.highpriority_flagged_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.highpriority_flagged_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_highpriority_flagged_"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_total_active_senders": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.total_active_senders": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.total_active_senders"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.total_active_senders"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_total_active_senders"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_fraud_risk_level": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.fraud_risk_level": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.fraud_risk_level"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.fraud_risk_level"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_fraud_risk_levels"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_anomaly_status": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.anomaly_status": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.anomaly_status"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.anomaly_status"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_anomaly_statuses"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_risk_tier": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.risk_tier": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.risk_tier"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.risk_tier"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_risk_tiers"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_fraud_risk_prob": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.fraud_risk_prob": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.fraud_risk_prob"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.fraud_risk_prob"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_fraud_risk_probs"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_anomaly_score": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.anomaly_score": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.anomaly_score"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.anomaly_score"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_anomaly_scores"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_anomaly_flag": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.anomaly_flag": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.anomaly_flag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.anomaly_flag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_anomaly_flags"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_confirmed_fraud_label": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.confirmed_fraud_label": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.confirmed_fraud_label"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.confirmed_fraud_label"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_confirmed_fraud_labels"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_zero_out_events": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.zero_out_events": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.zero_out_events"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.zero_out_events"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_zero_out_events"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_max_single_tx": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.max_single_tx": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.max_single_tx"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.max_single_tx"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_max_single_tx"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_total_volume": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.total_volume": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.total_volume"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.total_volume"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_total_volumes"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "scored_risk_queue.total_volume"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "total_volume_indicates_how_expensive_scored_risk_queues_are"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_avg_tx_per_hour": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.avg_tx_per_hour": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.avg_tx_per_hour"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.avg_tx_per_hour"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_avg_tx_per_hour"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_active_hour": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.active_hour": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.active_hour"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.active_hour"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_active_hours"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_tx_count": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.tx_count": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.tx_count"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.tx_count"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_tx_counts"
+			        }
+			      ]
+			    },
+			    "scored_risk_queue_has_sender_id": {
+			      "Binding": {
+			        "ConceptualEntity": "scored_risk_queue"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        },
+			        "scored_risk_queue.sender_id": {
+			          "Target": {
+			            "Entity": "scored_risk_queue.sender_id"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue.sender_id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_sender_ids"
+			        },
+			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "scored_risk_queue.sender_id"
+			            },
+			            "Verbs": [
+			              {
+			                "send": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "scored_risk_queue"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.75,
+			          "ID": "sender_ids_send_scored_risk_queues"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue.sender_id"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sender_ids_have_scored_risk_queues"
+			        }
+			      ]
+			    },
+			    "raw_transaction_is_expensive4": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.newbalance_dest": {
+			          "Target": {
+			            "Entity": "raw_transaction.newbalance_dest"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "raw_transaction.newbalance_dest"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "newbalance_dest_indicates_how_expensive_raw_transactions_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.newbalance_dest"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_newbalance_dests"
+			        }
+			      ]
+			    },
+			    "raw_transaction_is_expensive3": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.oldbalance_dest": {
+			          "Target": {
+			            "Entity": "raw_transaction.oldbalance_dest"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "raw_transaction.oldbalance_dest"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "oldbalance_dest_indicates_how_expensive_raw_transactions_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.oldbalance_dest"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_oldbalance_dests"
+			        }
+			      ]
+			    },
+			    "raw_transaction_is_expensive2": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.newbalance_orig": {
+			          "Target": {
+			            "Entity": "raw_transaction.newbalance_orig"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "raw_transaction.newbalance_orig"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "newbalance_orig_indicates_how_expensive_raw_transactions_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.newbalance_orig"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_newbalance_origs"
+			        }
+			      ]
+			    },
+			    "raw_transaction_has_name_dest": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.name_dest": {
+			          "Target": {
+			            "Entity": "raw_transaction.name_dest"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.name_dest"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_name_dests"
+			        }
+			      ]
+			    },
+			    "raw_transaction_has_is_fraud": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.is_fraud": {
+			          "Target": {
+			            "Entity": "raw_transaction.is_fraud"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.is_fraud"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_is_frauds"
+			        }
+			      ]
+			    },
+			    "raw_transaction_has_is_flagged_fraud": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "raw_transaction.is_flagged_fraud": {
+			          "Target": {
+			            "Entity": "raw_transaction.is_flagged_fraud"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction.is_flagged_fraud"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_is_flagged_frauds"
+			        }
+			      ]
+			    },
+			    "raw_transaction_has_scored_risk_queue": {
+			      "Binding": {
+			        "ConceptualEntity": "raw_transactions"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "raw_transaction": {
+			          "Target": {
+			            "Entity": "raw_transaction"
+			          }
+			        },
+			        "scored_risk_queue": {
+			          "Target": {
+			            "Entity": "scored_risk_queue"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "raw_transaction"
+			            },
+			            "Object": {
+			              "Role": "scored_risk_queue"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "raw_transactions_have_scored_risk_queues"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "scored_risk_queue"
+			            },
+			            "Object": {
+			              "Role": "raw_transaction"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "scored_risk_queues_have_raw_transactions"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

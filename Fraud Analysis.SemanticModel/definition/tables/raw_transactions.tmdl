@@ -1,0 +1,111 @@
+table raw_transactions
+	lineageTag: 848e27d0-c8a9-4e6e-abc2-0694a7d45e14
+
+	column step
+		dataType: int64
+		formatString: 0
+		lineageTag: 68d8b57e-14e2-4157-a593-d4101a2de245
+		summarizeBy: sum
+		sourceColumn: step
+
+		annotation SummarizationSetBy = Automatic
+
+	column type
+		dataType: string
+		lineageTag: 98c17bac-b081-4616-90a9-ee4c963753c0
+		summarizeBy: none
+		sourceColumn: type
+
+		annotation SummarizationSetBy = Automatic
+
+	column amount
+		dataType: double
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 047b3429-349f-49bc-b544-9f0f944cc039
+		summarizeBy: sum
+		sourceColumn: amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column nameOrig
+		dataType: string
+		lineageTag: 989ee57e-a8d7-4ffa-99ce-7831a8a2e6ef
+		summarizeBy: none
+		sourceColumn: nameOrig
+
+		annotation SummarizationSetBy = Automatic
+
+	column oldbalanceOrg
+		dataType: double
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: f17d7ac3-4668-42e9-831d-f62c52d99514
+		summarizeBy: sum
+		sourceColumn: oldbalanceOrg
+
+		annotation SummarizationSetBy = Automatic
+
+	column newbalanceOrig
+		dataType: double
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: fcda27b5-f33b-4387-9c34-b6bcdd8325e5
+		summarizeBy: sum
+		sourceColumn: newbalanceOrig
+
+		annotation SummarizationSetBy = Automatic
+
+	column nameDest
+		dataType: string
+		lineageTag: 0a73ff73-db22-40b4-aafe-49b37dee0c77
+		summarizeBy: none
+		sourceColumn: nameDest
+
+		annotation SummarizationSetBy = Automatic
+
+	column oldbalanceDest
+		dataType: double
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 43bc1477-38fd-49a6-84d8-7a97215bf99d
+		summarizeBy: sum
+		sourceColumn: oldbalanceDest
+
+		annotation SummarizationSetBy = Automatic
+
+	column newbalanceDest
+		dataType: double
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 200dedae-cae3-47f6-a002-ddeedd236e00
+		summarizeBy: sum
+		sourceColumn: newbalanceDest
+
+		annotation SummarizationSetBy = Automatic
+
+	column isFraud
+		dataType: int64
+		formatString: 0
+		lineageTag: 28edb6f7-809e-4dc3-9390-7b4952127a5b
+		summarizeBy: sum
+		sourceColumn: isFraud
+
+		annotation SummarizationSetBy = Automatic
+
+	column isFlaggedFraud
+		dataType: int64
+		formatString: 0
+		lineageTag: 146a5bf8-87fc-4341-849b-fa4152e2f9c5
+		summarizeBy: sum
+		sourceColumn: isFlaggedFraud
+
+		annotation SummarizationSetBy = Automatic
+
+	partition raw_transactions = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("C:\Users\juria\Documents\Fraud Analysis Project\raw_transactions.csv"), [Delimiter = ",", Columns = 11, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"step", Int64.Type}, {"type", type text}, {"amount", type number}, {"nameOrig", type text}, {"oldbalanceOrg", type number}, {"newbalanceOrig", type number}, {"nameDest", type text}, {"oldbalanceDest", type number}, {"newbalanceDest", type number}, {"isFraud", Int64.Type}, {"isFlaggedFraud", Int64.Type}}),
+				  #"Merged queries" = Table.NestedJoin(#"Changed column type", {"nameOrig"}, scored_risk_queue, {"sender_id"}, "scored_risk_queue", JoinKind.Inner),
+				  #"Removed columns" = Table.RemoveColumns(#"Merged queries", {"scored_risk_queue"})
+				in
+				  #"Removed columns"
+
