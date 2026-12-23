@@ -25,7 +25,7 @@ I built this project to simulate a full production-style analytics workflow: aud
 - **Data-Profiling Pivot:** Initial plotting of `avg_tx_per_hour` by `sender_id` produced a flat vertical line at `1.0`. A BigQuery validation check confirmed why: out of ~2.5M senders in `sender_activity_features`, 2,498,517 senders had only a single transaction in a single hour (only 24 had `2.0`). Pivoting the X-axis to the continuous `anomaly_score` revealed clear risk separation as scores cross `0.0` and dollar volume climbs toward $10M.
 
 ### 2. Investigator Triage Queue
-![Investigator Triage Queue](Investigator_Triage_Queue.png)
+![Investigator Triage Queue](Investigator_Triage_Queue.png?v=2)
 
 - An operational, slicer-driven worklist filtered to `Anomaly Detected` and `High Risk (≥75%)`, sorted descending by Anomaly Score and displaying Total Volume for immediate exposure prioritization.
 - **Key Finding, Why Multi-Signal Detection Matters:** Out of 207 flagged high-risk accounts, 191 experienced a zero-out event (`newbalanceOrig = 0`, red diamond). However, the remaining 16 accounts at the top of the queue showed `0` zero-out events (green circle) while still transferring $10,000,000 (PaySim's single-transfer cap). A rule-based system checking only for zero-outs would have missed these partial drains; combining volume, Isolation Forest anomaly scoring, and Random Forest probability successfully flags and ranks them at the top.
