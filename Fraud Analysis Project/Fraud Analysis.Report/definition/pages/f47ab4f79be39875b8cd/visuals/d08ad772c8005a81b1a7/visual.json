@@ -1,0 +1,351 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "d08ad772c8005a81b1a7",
+  "position": {
+    "x": 926.25,
+    "y": 746.25,
+    "z": 15,
+    "height": 275,
+    "width": 907.5,
+    "tabOrder": 15
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scored_risk_queue"
+                    }
+                  },
+                  "Property": "risk_tier"
+                }
+              },
+              "queryRef": "scored_risk_queue.risk_tier",
+              "nativeQueryRef": "Risk Tier",
+              "displayName": "Risk Tier"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scored_risk_queue"
+                    }
+                  },
+                  "Property": "Fraud Risk Level"
+                }
+              },
+              "queryRef": "scored_risk_queue.Fraud Risk Level",
+              "nativeQueryRef": "Fraud Risk Level"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scored_risk_queue"
+                    }
+                  },
+                  "Property": "Anomaly Status"
+                }
+              },
+              "queryRef": "scored_risk_queue.Anomaly Status",
+              "nativeQueryRef": "Anomaly Status"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "scored_risk_queue"
+                        }
+                      },
+                      "Property": "active_hours"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "scored_risk_queue.active_hours",
+              "nativeQueryRef": "Sum of active_hours",
+              "displayName": "Active Hours"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "scored_risk_queue"
+                        }
+                      },
+                      "Property": "avg_tx_per_hour"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "scored_risk_queue.avg_tx_per_hour",
+              "nativeQueryRef": "Average of avg_tx_per_hour",
+              "displayName": "Avg Tx / Hour"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 9,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            },
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Account Risk & Activity Summary'"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "21D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "divider": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "actionButtonSection": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "5ab04eb0913011ed3dc3",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "scored_risk_queue"
+              }
+            },
+            "Property": "risk_tier"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c5623fa2d010c6d51e4d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "scored_risk_queue"
+              }
+            },
+            "Property": "Fraud Risk Level"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "bcccdc6eae37500c0c5d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "scored_risk_queue"
+              }
+            },
+            "Property": "Anomaly Status"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7dea0bd884a571092351",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "scored_risk_queue"
+                  }
+                },
+                "Property": "avg_tx_per_hour"
+              }
+            },
+            "Function": 1
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "89c64253b83e3a95914c",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "scored_risk_queue"
+                  }
+                },
+                "Property": "active_hours"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

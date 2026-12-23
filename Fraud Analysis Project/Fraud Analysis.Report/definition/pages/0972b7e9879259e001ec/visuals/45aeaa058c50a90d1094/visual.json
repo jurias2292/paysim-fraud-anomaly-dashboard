@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "45aeaa058c50a90d1094",
+  "position": {
+    "x": 267.5,
+    "y": 170,
+    "z": 0,
+    "height": 145,
+    "width": 280,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scored_risk_queue"
+                    }
+                  },
+                  "Property": "Total Active Senders"
+                }
+              },
+              "queryRef": "scored_risk_queue.Total Active Senders",
+              "nativeQueryRef": "Total Active Senders"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c895cfc02ad70314ac43",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "scored_risk_queue"
+              }
+            },
+            "Property": "Total Active Senders"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

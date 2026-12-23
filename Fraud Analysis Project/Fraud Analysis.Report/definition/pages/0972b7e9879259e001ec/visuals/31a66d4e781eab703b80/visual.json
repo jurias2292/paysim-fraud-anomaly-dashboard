@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "31a66d4e781eab703b80",
+  "position": {
+    "x": 1433.75,
+    "y": 170,
+    "z": 3000,
+    "height": 145,
+    "width": 280,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scored_risk_queue"
+                    }
+                  },
+                  "Property": "Fraud Catch Rate (Recall)"
+                }
+              },
+              "queryRef": "scored_risk_queue.Fraud Catch Rate (Recall)",
+              "nativeQueryRef": "Fraud Catch Rate (Recall)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "93ada00d05c0cbb1e4c8",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "scored_risk_queue"
+              }
+            },
+            "Property": "Fraud Catch Rate (Recall)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

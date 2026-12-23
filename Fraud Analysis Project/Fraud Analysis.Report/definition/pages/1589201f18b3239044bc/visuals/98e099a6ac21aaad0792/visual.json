@@ -1,0 +1,85 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "98e099a6ac21aaad0792",
+  "position": {
+    "x": 43.75,
+    "y": 350,
+    "z": 3000,
+    "height": 113.75,
+    "width": 210,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scored_risk_queue"
+                    }
+                  },
+                  "Property": "Fraud Risk Level"
+                }
+              },
+              "queryRef": "scored_risk_queue.Fraud Risk Level",
+              "nativeQueryRef": "Fraud Risk Level",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "orientation": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "860ea1e615586c6b3302",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "scored_risk_queue"
+              }
+            },
+            "Property": "Fraud Risk Level"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

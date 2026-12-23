@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "09e42fd79bbdbc602790",
+  "position": {
+    "x": 1060,
+    "y": 170,
+    "z": 2000,
+    "height": 145,
+    "width": 280,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scored_risk_queue"
+                    }
+                  },
+                  "Property": "Total Flagged Volume"
+                }
+              },
+              "queryRef": "scored_risk_queue.Total Flagged Volume",
+              "nativeQueryRef": "Total Flagged Volume"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "14bbf2c75a36b6013b60",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "scored_risk_queue"
+              }
+            },
+            "Property": "Total Flagged Volume"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
